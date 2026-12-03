@@ -201,6 +201,7 @@ add name=ha_onmaster_new owner=admin policy=ftp,reboot,read,write,policy,test,pa
 	\n:global haInterface\
 	\n:execute \"/interface ethernet enable [find]\"\
 	\n:execute \"/interface bonding enable [find]\"\
+	\n:execute \"/interface wireguard enable [find]\"\
 	\n:if ([:pick [/system resource get version] 0 ] = 6) do={\
 	\n   :execute \"/routing bgp peer enable [find]\"\
 	\n}\
