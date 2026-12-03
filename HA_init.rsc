@@ -189,6 +189,7 @@ add name=ha_onbackup_new owner=admin policy=ftp,reboot,read,write,policy,test,pa
 	\n:if ([:pick [/system resource get version] 0 ] = 7) do={\
 	\n   :execute \"/routing bgp connection disable [find]\"\
 	\n}\
+	\n:execute \"/interface wireguard disable [find]\"\
 	\n:execute \"/interface bonding disable [find]\"\
 	\n:execute \"/interface ethernet disable [find where default-name!=\\\"\$haInterface\\\" and comment!=\\\"HA_RESCUE\\\"]\"\
 	\n:execute \"ha_setidentity\"\
