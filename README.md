@@ -32,8 +32,8 @@ Bootstrapped from complete erased routers and then config built up once HA insta
 [MIkrotik - REAL HA Configuration](https://www.youtube.com/watch?v=GEef9P8wwxs)
 
 # Installing
-1. Source a pair of matching routers, ideally CCR1009-8g-1s-1s+.
-2. Install RouterOS v6.44.6 and make sure the Routerboard firmware is up date.
+1. Source a pair of matching routers, CCR2004 is eligible to setup (CCR2216 require additional scripts changes)
+2. Install RouterOS v7.23.8 and make sure the Routerboard firmware is up date.
 3. Ensure you have serial connections to both devices.
 4. Reset both routers using the command:
 `/file remove [find]; /system reset-configuration keep-users=no no-defaults=yes skip-backup=yes`
