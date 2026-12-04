@@ -1,8 +1,8 @@
 # ha-mikrotik (Tested stable)
 High availability code for Mikrotik routers
 
-# Status: November 1st 2023
-**RouterOS 7.11.2** Currently testing this version using this branch.
+# Status: November 1st 2026
+**RouterOS 7.25.2** Currently testing this version using this branch.
 
 # Warning
 Please do not test this on production routers. This should be tested in a lab setup with complete out of band serial access.
