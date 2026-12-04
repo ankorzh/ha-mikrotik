@@ -34,7 +34,7 @@ Bootstrapped from complete erased routers and then config built up once HA insta
 # Installing
 1. Source a pair of matching routers, CCR2004 is eligible to setup (CCR2216 require additional scripts changes)
 2. Install RouterOS v7.23.8 and make sure the Routerboard firmware is up date.
-3. Ensure you have serial connections to both devices.
+3. Ensure you have serial connections to both devices or external router for mac-telnet connection.
 4. Reset both routers using the command:
 `/file remove [find]; /system reset-configuration keep-users=no no-defaults=yes skip-backup=yes`
 5. Connect an ethernet cable between ether8 and ether8.
